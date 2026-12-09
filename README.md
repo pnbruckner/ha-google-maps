@@ -169,7 +169,7 @@ In addition to those shared accounts, the integration can also create a tracker 
 Unfortunately, though, that tracker will be [missing some data](#missing-data-for-account-tracker).
 Since there may not be a device associated with the account, or even if there is, the tracker will be missing some data,
 an option is provided to enable or disable the creation of this "account tracker" entity.
-See [Account Strategies](account-strategies) for more detail.
+See [Account Strategies](#account-strategies) for more detail.
 
 #### GPS Accuracy Limit
 
